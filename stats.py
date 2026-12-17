@@ -95,12 +95,19 @@ def collect(old: dict, token: str, user: str) -> tuple[dict, list[str]]:
 
 
 def push() -> None:
-    git("add", FILE.name)
-    git("commit", "-q", "-m", "Update stats")
+    """Save stats.json on main. If main moved meanwhile (the poster, or a re-run of an old run), start from
+    the new main and put this reading on top: the newest reading wins, so there is nothing to merge."""
+    reading = FILE.read_bytes()
     for _ in range(5):
-        if git("push", "-q", check=False).returncode == 0:
+        git("add", FILE.name)
+        if git("diff", "--cached", "--quiet", check=False).returncode == 0:
             return
-        git("pull", "-q", "--rebase", check=False)
+        git("commit", "-q", "-m", "Update stats")
+        if git("push", "-q", "origin", "HEAD:main", check=False).returncode == 0:
+            return
+        git("fetch", "-q", "origin", "main")
+        git("reset", "-q", "--hard", "FETCH_HEAD")
+        FILE.write_bytes(reading)
     raise RuntimeError("could not push stats.json")
 
 
