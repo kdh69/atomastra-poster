@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write Atomastra's Facebook and Instagram follower counts, and the likes on the latest post, to stats.json.
 
-Runs hourly on GitHub Actions (.github/workflows/stats.yml). The Atomastra Home Screen widget reads the file.
+Runs on GitHub Actions (.github/workflows/stats.yml), as often as GitHub starts it. The Atomastra Home Screen widget reads the file.
 Read-only: every call to Meta is a GET. Only public numbers and public links are written; the token never is.
 
 A part that can't be read keeps its last value and its own "at", so the widget can tell how old it is.
@@ -31,13 +31,18 @@ def facebook(token: str) -> dict:
     return {"followers": page["followers_count"], "link": page.get("link")}
 
 
+def absolute(link: str | None) -> str | None:
+    return "https://www.facebook.com" + link if link and link.startswith("/") else link
+
+
 def facebook_latest(token: str) -> dict | None:
-    posts = graph("GET", "me/published_posts", token, limit=1,
-                  fields="created_time,permalink_url,reactions.limit(0).summary(total_count)").get("data", [])
+    # published_posts needs pages_read_user_content, which the token doesn't have (tested 17 Dec 2026)
+    posts = graph("GET", "me/video_reels", token, limit=1,
+                  fields="created_time,permalink_url,likes.limit(0).summary(total_count)").get("data", [])
     if not posts:
         return None
     p = posts[0]
-    return {"likes": p["reactions"]["summary"]["total_count"], "link": p.get("permalink_url"), "posted": p.get("created_time")}
+    return {"likes": p["likes"]["summary"]["total_count"], "link": absolute(p.get("permalink_url")), "posted": p.get("created_time")}
 
 
 def instagram(user: str, token: str) -> dict:
@@ -101,7 +106,7 @@ def main(strict: bool) -> int:
         FILE.write_text(json.dumps(new, indent=1) + "\n", encoding="utf-8")
         if os.environ.get("GITHUB_ACTIONS"):
             push()
-    # Hourly runs only warn, so an expired token doesn't send 24 emails a day; the widget shows the numbers' age
+    # Scheduled runs only warn, so an expired token doesn't send emails all day; the widget shows the numbers' age
     return 1 if strict and missing else 0
 
 
