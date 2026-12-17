@@ -1,5 +1,8 @@
-# Writes Atomastra's follower counts and latest likes to stats.json (stats.py), for the Home Screen
-# widget. GitHub starts only a few scheduled runs a day here, so it asks often and also follows post.yml. Read-only on Facebook and Instagram. Same secret as post.yml.
+# Writes Atomastra's follower counts and newest posts' numbers to stats.json (stats.py), for the Home
+# Screen widget. Read-only on Facebook and Instagram. Same secret as post.yml.
+# GitHub starts only a few scheduled runs a day here, so each run starts the next one: the job "next" waits
+# in the environment "stats-timer" (Settings > Environments > stats-timer > Wait timer: 20 minutes), which
+# uses no runner, then dispatches. With no timer set it stops there and the schedule carries on alone.
 name: stats
 on:
   schedule:
@@ -8,12 +11,18 @@ on:
     workflows: [post]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      quiet:
+        description: "Started by the last run: only warn if a count cannot be read"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: [stats.py, .github/workflows/stats.yml]
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: stats
@@ -23,6 +32,8 @@ jobs:
   stats:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      done: ${{ steps.done.outputs.at }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,8 +43,27 @@ jobs:
       - name: Read the counts
         env:
           IG_PAGE_TOKEN_ATOMASTRA: ${{ secrets.IG_PAGE_TOKEN_ATOMASTRA }}
-          STRICT: ${{ (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && '--strict' || '' }}
+          STRICT: ${{ (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && !inputs.quiet)) && '--strict' || '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python stats.py $STRICT
+      - id: done
+        if: always()
+        run: echo "at=$(date +%s)" >> "$GITHUB_OUTPUT"
+
+  next:
+    needs: stats
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: stats-timer
+    steps:
+      - name: Start the next run, only if the timer really waited
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DONE: ${{ needs.stats.outputs.done }}
+        run: |
+          waited=$(( $(date +%s) - ${DONE:-$(date +%s)} ))
+          if [ "$waited" -lt 600 ]; then echo "::notice::no wait timer on stats-timer yet, so not starting the next run"; exit 0; fi
+          gh workflow run stats.yml -R "$GITHUB_REPOSITORY" --ref main -f quiet=true

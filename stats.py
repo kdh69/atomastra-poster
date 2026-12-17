@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write Atomastra's Facebook and Instagram follower counts, and the likes on the latest post, to stats.json.
+"""Write Atomastra's Facebook and Instagram follower counts, and how the newest posts are doing, to stats.json.
 
 Runs on GitHub Actions (.github/workflows/stats.yml), as often as GitHub starts it. The Atomastra Home Screen widget reads the file.
 Read-only: every call to Meta is a GET. Only public numbers and public links are written; the token never is.
@@ -21,6 +21,7 @@ from post import ROOT, git, graph, load_tokens, log, scrub, stamp
 
 ACCOUNT = "Atomastra"
 FILE = ROOT / "stats.json"
+KEEP_POSTS = 10
 KEEP_DAYS = 120   # the widget takes a small file
 
 
@@ -35,33 +36,41 @@ def absolute(link: str | None) -> str | None:
     return "https://www.facebook.com" + link if link and link.startswith("/") else link
 
 
-def facebook_latest(token: str) -> dict | None:
+def facebook_posts(token: str) -> list[dict]:
+    """The newest Reels that are out, newest first. Booked ones are in the same list with published false."""
     # published_posts needs pages_read_user_content, which the token doesn't have (tested 17 Dec 2026)
-    posts = graph("GET", "me/video_reels", token, limit=1,
-                  fields="created_time,permalink_url,likes.limit(0).summary(total_count)").get("data", [])
-    if not posts:
-        return None
-    p = posts[0]
-    return {"likes": p["likes"]["summary"]["total_count"], "link": absolute(p.get("permalink_url")), "posted": p.get("created_time")}
+    reels = graph("GET", "me/video_reels", token, limit=25,
+                  fields="created_time,published,permalink_url,views,likes.limit(0).summary(total_count),"
+                         "comments.limit(0).summary(total_count)").get("data", [])
+    return [{"posted": r.get("created_time"), "views": r.get("views"), "likes": total(r, "likes"),
+             "comments": total(r, "comments"), "link": absolute(r.get("permalink_url"))}
+            for r in sorted(reels, key=lambda r: r.get("created_time") or "", reverse=True) if r.get("published")][:KEEP_POSTS]
+
+
+def total(item: dict, edge: str) -> int | None:
+    return item.get(edge, {}).get("summary", {}).get("total_count")
 
 
 def instagram(user: str, token: str) -> dict:
     return {"followers": graph("GET", user, token, fields="followers_count")["followers_count"]}
 
 
-def instagram_latest(user: str, token: str) -> dict | None:
-    media = graph("GET", f"{user}/media", token, fields="like_count,permalink,timestamp", limit=1).get("data", [])
-    if not media:
-        return None
-    m = media[0]
-    return {"likes": m.get("like_count"), "link": m.get("permalink"), "posted": m.get("timestamp")}
+def instagram_posts(user: str, token: str) -> list[dict]:
+    media = graph("GET", f"{user}/media", token, limit=KEEP_POSTS,
+                  fields="like_count,comments_count,permalink,timestamp,insights.metric(views)").get("data", [])
+    out = []
+    for m in media:
+        views = next((v["values"][0]["value"] for v in m.get("insights", {}).get("data", []) if v.get("name") == "views"), None)
+        out.append({"posted": m.get("timestamp"), "views": views, "likes": m.get("like_count"),
+                    "comments": m.get("comments_count"), "link": m.get("permalink")})
+    return out
 
 
 def collect(old: dict, token: str, user: str) -> tuple[dict, list[str]]:
     """The new file, and the names of the follower counts that could not be read."""
     new, missing = {**old, "at": stamp()}, []
-    for name, counts, latest in (("facebook", lambda: facebook(token), lambda: facebook_latest(token)),
-                                 ("instagram", lambda: instagram(user, token), lambda: instagram_latest(user, token))):
+    for name, counts, posts in (("facebook", lambda: facebook(token), lambda: facebook_posts(token)),
+                                 ("instagram", lambda: instagram(user, token), lambda: instagram_posts(user, token))):
         part = dict(old.get(name, {}))
         try:
             part.update(counts(), at=stamp())
@@ -70,10 +79,11 @@ def collect(old: dict, token: str, user: str) -> tuple[dict, list[str]]:
             missing.append(name)
             print(f"::warning::{name} followers: {scrub(e)}", flush=True)
         try:
-            part["latest"] = latest()
-            log(f"{name}: latest post read")
+            part["posts"] = posts()
+            part.pop("latest", None)
+            log(f"{name}: {len(part['posts'])} posts read")
         except Exception as e:
-            print(f"::warning::{name} latest post: {scrub(e)}", flush=True)
+            print(f"::warning::{name} posts: {scrub(e)}", flush=True)
         if part:
             new[name] = part
     # One row a day (New York time), the day's last reading: [date, facebook, instagram]
