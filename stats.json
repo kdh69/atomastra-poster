@@ -1,0 +1,24 @@
+{
+ "at": "2026-12-17T17:02:58+00:00",
+ "facebook": {
+  "followers": 8370,
+  "link": "https://www.facebook.com/1371709709369531",
+  "at": "2026-12-17T17:02:59+00:00"
+ },
+ "instagram": {
+  "followers": 393,
+  "at": "2026-12-17T17:03:00+00:00",
+  "latest": {
+   "likes": 1,
+   "link": "https://www.instagram.com/reel/DhDjuqVBnV1/",
+   "posted": "2026-12-17T16:01:03+0000"
+  }
+ },
+ "days": [
+  [
+   "2026-12-17",
+   8370,
+   393
+  ]
+ ]
+}
