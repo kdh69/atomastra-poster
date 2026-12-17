@@ -1,34 +1,34 @@
 {
- "at": "2026-12-17T22:04:02+00:00",
+ "at": "2026-12-17T22:19:49+00:00",
  "facebook": {
-  "followers": 8389,
+  "followers": 8390,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-17T22:04:02+00:00",
+  "at": "2026-12-17T22:19:49+00:00",
   "posts": [
    {
     "posted": "2026-12-17T16:00:23+0000",
-    "views": 499,
+    "views": 519,
     "likes": 3,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1887194325802905/"
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 13781,
+    "views": 13932,
     "likes": 175,
     "comments": 11,
     "link": "https://www.facebook.com/reel/1059320809752335/"
    },
    {
     "posted": "2026-12-16T16:00:30+0000",
-    "views": 4978,
+    "views": 4981,
     "likes": 32,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1224706147168517/"
    },
    {
     "posted": "2026-12-15T23:00:26+0000",
-    "views": 4668,
+    "views": 4670,
     "likes": 43,
     "comments": 1,
     "link": "https://www.facebook.com/reel/29439771982338951/"
@@ -70,32 +70,32 @@
    },
    {
     "posted": "2026-12-12T23:00:51+0000",
-    "views": 5173,
+    "views": 5175,
     "likes": 59,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2140159813305860/"
    }
   ],
   "week": {
-   "views": 149817,
+   "views": 150019,
    "of": "page",
-   "at": "2026-12-17T22:04:04+00:00"
+   "at": "2026-12-17T22:19:51+00:00"
   }
  },
  "instagram": {
   "followers": 396,
-  "at": "2026-12-17T22:04:05+00:00",
+  "at": "2026-12-17T22:19:52+00:00",
   "posts": [
    {
     "posted": "2026-12-17T16:01:03+0000",
-    "views": 436,
+    "views": 442,
     "likes": 5,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhDjuqVBnV1/"
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4245,
+    "views": 4277,
     "likes": 85,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
@@ -161,7 +161,7 @@
  "days": [
   [
    "2026-12-17",
-   8389,
+   8390,
    396
   ]
  ]
