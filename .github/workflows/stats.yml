@@ -1,0 +1,36 @@
+# Writes Atomastra's follower counts and latest likes to stats.json every hour (stats.py), for the
+# Home Screen widget. Read-only on Facebook and Instagram. Same secret as post.yml.
+name: stats
+on:
+  schedule:
+    - cron: "39 * * * *"   # between post.yml's runs
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [stats.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Read the counts
+        env:
+          IG_PAGE_TOKEN_ATOMASTRA: ${{ secrets.IG_PAGE_TOKEN_ATOMASTRA }}
+          STRICT: ${{ github.event_name != 'schedule' && '--strict' || '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python stats.py $STRICT
