@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write Atomastra's Facebook and Instagram follower counts, and how the newest posts are doing, to stats.json.
+"""Write Atomastra's Facebook and Instagram follower counts, the last 7 days' views, and how the newest posts are doing, to stats.json.
 
 Runs on GitHub Actions (.github/workflows/stats.yml), as often as GitHub starts it. The Atomastra Home Screen widget reads the file.
 Read-only: every call to Meta is a GET. Only public numbers and public links are written; the token never is.
@@ -47,6 +47,28 @@ def facebook_posts(token: str) -> list[dict]:
             for r in sorted(reels, key=lambda r: r.get("created_time") or "", reverse=True) if r.get("published")][:KEEP_POSTS]
 
 
+def facebook_week(token: str) -> dict:
+    """Views in the last 7 days. The Page's own count (every post, old ones too) where the token may read it,
+    else the views so far of the Reels that went out in the last 7 days. "of" says which."""
+    now = dt.datetime.now(dt.timezone.utc)
+    for metric in ("page_media_view", "page_video_views"):
+        try:
+            data = graph("GET", "me/insights", token, metric=metric, period="day",
+                         since=int((now - dt.timedelta(days=8)).timestamp()), until=int(now.timestamp())).get("data", [])
+            days = [v["value"] for v in data[0]["values"] if isinstance(v.get("value"), int)][-7:] if data else []
+            if len(days) == 7 and sum(days):
+                log(f"facebook: {sum(days)} {metric} in 7 days")
+                return {"views": sum(days), "of": "page"}
+            log(f"facebook: {metric} has {len(days)} days")
+        except Exception as e:  # no right to read it, or the metric is gone
+            log(f"facebook: {metric} not read: {scrub(e)}")
+    reels = graph("GET", "me/video_reels", token, limit=60, fields="created_time,published,views").get("data", [])
+    since = (now - dt.timedelta(days=7)).isoformat()[:19]   # both in UTC
+    out = [r["views"] for r in reels if r.get("published") and (r.get("created_time") or "") >= since and isinstance(r.get("views"), int)]
+    log(f"facebook: {sum(out)} views of the {len(out)} Reels of the last 7 days")
+    return {"views": sum(out), "of": "reels"}
+
+
 def total(item: dict, edge: str) -> int | None:
     return item.get(edge, {}).get("summary", {}).get("total_count")
 
@@ -84,6 +106,11 @@ def collect(old: dict, token: str, user: str) -> tuple[dict, list[str]]:
             log(f"{name}: {len(part['posts'])} posts read")
         except Exception as e:
             print(f"::warning::{name} posts: {scrub(e)}", flush=True)
+        if name == "facebook":
+            try:
+                part["week"] = {**facebook_week(token), "at": stamp()}
+            except Exception as e:
+                print(f"::warning::{name} 7-day views: {scrub(e)}", flush=True)
         if part:
             new[name] = part
     # One row a day (New York time), the day's last reading: [date, facebook, instagram]
