@@ -1,27 +1,27 @@
 {
- "at": "2026-12-18T12:04:31+00:00",
+ "at": "2026-12-18T12:20:02+00:00",
  "facebook": {
   "followers": 8424,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-18T12:04:31+00:00",
+  "at": "2026-12-18T12:20:02+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 1495,
-    "likes": 8,
+    "views": 1551,
+    "likes": 9,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1486647156208743/"
    },
    {
     "posted": "2026-12-17T16:00:23+0000",
-    "views": 2763,
+    "views": 2769,
     "likes": 17,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1887194325802905/"
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 19643,
+    "views": 19746,
     "likes": 227,
     "comments": 16,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,19 +77,19 @@
    }
   ],
   "week": {
-   "day": 2450,
+   "day": 2604,
    "dayEnd": "2026-12-19T08:00:00+0000",
-   "views": 136100,
-   "month": 1364472,
-   "all": 1369415,
+   "views": 136254,
+   "month": 1364626,
+   "all": 1369569,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-18T12:04:33+00:00"
+   "at": "2026-12-18T12:20:04+00:00"
   }
  },
  "instagram": {
   "followers": 402,
-  "at": "2026-12-18T12:04:33+00:00",
+  "at": "2026-12-18T12:20:05+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:48+0000",
@@ -100,21 +100,21 @@
    },
    {
     "posted": "2026-12-17T16:01:03+0000",
-    "views": 1052,
-    "likes": 17,
+    "views": 1089,
+    "likes": 19,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhDjuqVBnV1/"
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4562,
+    "views": 4564,
     "likes": 88,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
    },
    {
     "posted": "2026-12-16T16:00:49+0000",
-    "views": 1421,
+    "views": 1422,
     "likes": 31,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhA-6yvlkrS/"
