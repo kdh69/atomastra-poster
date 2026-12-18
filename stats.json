@@ -1,27 +1,27 @@
 {
- "at": "2026-12-18T06:22:05+00:00",
+ "at": "2026-12-18T06:37:34+00:00",
  "facebook": {
-  "followers": 8404,
+  "followers": 8406,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-18T06:22:05+00:00",
+  "at": "2026-12-18T06:37:35+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 814,
+    "views": 834,
     "likes": 7,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1486647156208743/"
    },
    {
     "posted": "2026-12-17T16:00:23+0000",
-    "views": 1688,
+    "views": 1802,
     "likes": 12,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1887194325802905/"
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 18355,
+    "views": 18391,
     "likes": 210,
     "comments": 15,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,37 +77,37 @@
    }
   ],
   "week": {
-   "day": 23344,
+   "day": 23511,
    "dayEnd": "2026-12-18T08:00:00+0000",
-   "views": 158111,
-   "month": 1361202,
-   "all": 1365453,
+   "views": 158278,
+   "month": 1361369,
+   "all": 1365620,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-18T06:22:08+00:00"
+   "at": "2026-12-18T06:37:37+00:00"
   }
  },
  "instagram": {
   "followers": 400,
-  "at": "2026-12-18T06:22:08+00:00",
+  "at": "2026-12-18T06:37:37+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:48+0000",
-    "views": 611,
-    "likes": 31,
+    "views": 649,
+    "likes": 32,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhETxqWQaId/"
    },
    {
     "posted": "2026-12-17T16:01:03+0000",
-    "views": 665,
+    "views": 677,
     "likes": 7,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhDjuqVBnV1/"
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4500,
+    "views": 4503,
     "likes": 87,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
@@ -171,7 +171,7 @@
   ],
   [
    "2026-12-18",
-   8404,
+   8406,
    400
   ]
  ]
