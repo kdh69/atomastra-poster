@@ -1,28 +1,28 @@
 {
- "at": "2026-12-18T00:39:10+00:00",
+ "at": "2026-12-18T00:54:35+00:00",
  "facebook": {
-  "followers": 8397,
+  "followers": 8396,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-18T00:39:11+00:00",
+  "at": "2026-12-18T00:54:35+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 293,
+    "views": 306,
     "likes": 2,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1486647156208743/"
    },
    {
     "posted": "2026-12-17T16:00:23+0000",
-    "views": 760,
+    "views": 789,
     "likes": 3,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1887194325802905/"
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 16184,
-    "likes": 192,
+    "views": 16628,
+    "likes": 195,
     "comments": 14,
     "link": "https://www.facebook.com/reel/1059320809752335/"
    },
@@ -35,14 +35,14 @@
    },
    {
     "posted": "2026-12-15T23:00:26+0000",
-    "views": 4683,
+    "views": 4684,
     "likes": 43,
     "comments": 1,
     "link": "https://www.facebook.com/reel/29439771982338951/"
    },
    {
     "posted": "2026-12-15T16:00:43+0000",
-    "views": 4971,
+    "views": 4972,
     "likes": 49,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2200884850502267/"
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-13T23:00:52+0000",
-    "views": 5302,
+    "views": 5303,
     "likes": 27,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2123316955018568/"
@@ -77,19 +77,19 @@
    }
   ],
   "week": {
-   "views": 153053,
+   "views": 153330,
    "of": "page",
-   "at": "2026-12-18T00:39:14+00:00"
+   "at": "2026-12-18T00:54:37+00:00"
   }
  },
  "instagram": {
   "followers": 398,
-  "at": "2026-12-18T00:39:14+00:00",
+  "at": "2026-12-18T00:54:37+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:48+0000",
     "views": 225,
-    "likes": 6,
+    "likes": 7,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhETxqWQaId/"
    },
@@ -161,7 +161,7 @@
  "days": [
   [
    "2026-12-17",
-   8397,
+   8396,
    398
   ]
  ]
