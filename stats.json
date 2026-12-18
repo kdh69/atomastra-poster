@@ -1,27 +1,27 @@
 {
- "at": "2026-12-18T07:54:45+00:00",
+ "at": "2026-12-18T08:10:24+00:00",
  "facebook": {
-  "followers": 8411,
+  "followers": 8412,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-18T07:54:45+00:00",
+  "at": "2026-12-18T08:10:24+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 933,
+    "views": 955,
     "likes": 7,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1486647156208743/"
    },
    {
     "posted": "2026-12-17T16:00:23+0000",
-    "views": 2271,
+    "views": 2317,
     "likes": 14,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1887194325802905/"
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 18655,
+    "views": 18693,
     "likes": 211,
     "comments": 15,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,37 +77,37 @@
    }
   ],
   "week": {
-   "day": 24633,
-   "dayEnd": "2026-12-18T08:00:00+0000",
-   "views": 159400,
-   "month": 1362491,
-   "all": 1366742,
+   "day": 0,
+   "dayEnd": "2026-12-19T08:00:00+0000",
+   "views": 133575,
+   "month": 1361944,
+   "all": 1366887,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-18T07:54:47+00:00"
+   "at": "2026-12-18T08:10:26+00:00"
   }
  },
  "instagram": {
   "followers": 402,
-  "at": "2026-12-18T07:54:47+00:00",
+  "at": "2026-12-18T08:10:26+00:00",
   "posts": [
    {
     "posted": "2026-12-17T23:00:48+0000",
-    "views": 881,
+    "views": 896,
     "likes": 40,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhETxqWQaId/"
    },
    {
     "posted": "2026-12-17T16:01:03+0000",
-    "views": 745,
-    "likes": 7,
+    "views": 765,
+    "likes": 8,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhDjuqVBnV1/"
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4523,
+    "views": 4526,
     "likes": 87,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
@@ -171,7 +171,7 @@
   ],
   [
    "2026-12-18",
-   8411,
+   8412,
    402
   ]
  ]
