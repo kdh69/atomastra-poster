@@ -1,20 +1,20 @@
 {
- "at": "2026-12-18T19:37:37+00:00",
+ "at": "2026-12-18T19:53:13+00:00",
  "facebook": {
-  "followers": 8451,
+  "followers": 8452,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-18T19:37:38+00:00",
+  "at": "2026-12-18T19:53:14+00:00",
   "posts": [
    {
     "posted": "2026-12-18T16:00:31+0000",
-    "views": 732,
+    "views": 763,
     "likes": 8,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1972735927026193/"
    },
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 2931,
+    "views": 2934,
     "likes": 18,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1486647156208743/"
@@ -28,14 +28,14 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 22239,
-    "likes": 253,
+    "views": 22301,
+    "likes": 255,
     "comments": 17,
     "link": "https://www.facebook.com/reel/1059320809752335/"
    },
    {
     "posted": "2026-12-16T16:00:30+0000",
-    "views": 5056,
+    "views": 5057,
     "likes": 33,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1224706147168517/"
@@ -77,23 +77,23 @@
    }
   ],
   "week": {
-   "day": 8638,
+   "day": 8750,
    "dayEnd": "2026-12-19T08:00:00+0000",
-   "views": 142307,
-   "month": 1370679,
-   "all": 1375622,
+   "views": 142419,
+   "month": 1370791,
+   "all": 1375734,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-18T19:37:40+00:00"
+   "at": "2026-12-18T19:53:16+00:00"
   }
  },
  "instagram": {
   "followers": 405,
-  "at": "2026-12-18T19:37:40+00:00",
+  "at": "2026-12-18T19:53:17+00:00",
   "posts": [
    {
     "posted": "2026-12-18T16:01:16+0000",
-    "views": 772,
+    "views": 806,
     "likes": 12,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhGIhjKCdA3/"
@@ -114,7 +114,7 @@
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4601,
+    "views": 4603,
     "likes": 88,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
@@ -171,7 +171,7 @@
   ],
   [
    "2026-12-18",
-   8451,
+   8452,
    405
   ]
  ]
