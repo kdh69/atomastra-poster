@@ -1,20 +1,20 @@
 {
- "at": "2026-12-18T20:40:21+00:00",
+ "at": "2026-12-18T20:56:11+00:00",
  "facebook": {
-  "followers": 8457,
+  "followers": 8458,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-18T20:40:21+00:00",
+  "at": "2026-12-18T20:56:11+00:00",
   "posts": [
    {
     "posted": "2026-12-18T16:00:31+0000",
-    "views": 866,
+    "views": 931,
     "likes": 10,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1972735927026193/"
    },
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 2949,
+    "views": 2958,
     "likes": 18,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1486647156208743/"
@@ -28,8 +28,8 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 22449,
-    "likes": 259,
+    "views": 22496,
+    "likes": 260,
     "comments": 17,
     "link": "https://www.facebook.com/reel/1059320809752335/"
    },
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-14T16:00:26+0000",
-    "views": 3055,
+    "views": 3056,
     "likes": 21,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1158779453733444/"
@@ -77,30 +77,30 @@
    }
   ],
   "week": {
-   "day": 9183,
+   "day": 9440,
    "dayEnd": "2026-12-19T08:00:00+0000",
-   "views": 142852,
-   "month": 1371224,
-   "all": 1376167,
+   "views": 143109,
+   "month": 1371481,
+   "all": 1376424,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-18T20:40:24+00:00"
+   "at": "2026-12-18T20:56:13+00:00"
   }
  },
  "instagram": {
   "followers": 405,
-  "at": "2026-12-18T20:40:24+00:00",
+  "at": "2026-12-18T20:56:14+00:00",
   "posts": [
    {
     "posted": "2026-12-18T16:01:16+0000",
-    "views": 905,
-    "likes": 14,
+    "views": 937,
+    "likes": 15,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhGIhjKCdA3/"
    },
    {
     "posted": "2026-12-17T23:00:48+0000",
-    "views": 965,
+    "views": 968,
     "likes": 41,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhETxqWQaId/"
@@ -171,7 +171,7 @@
   ],
   [
    "2026-12-18",
-   8457,
+   8458,
    405
   ]
  ]
