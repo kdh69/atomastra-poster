@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write Atomastra's Facebook and Instagram follower counts, the last 7 days' views, and how the newest posts are doing, to stats.json.
+"""Write Atomastra's Facebook and Instagram follower counts, the Page's views by day, week, month and all time, and how the newest posts are doing, to stats.json.
 
 Runs on GitHub Actions (.github/workflows/stats.yml), as often as GitHub starts it. The Atomastra Home Screen widget reads the file.
 Read-only: every call to Meta is a GET. Only public numbers and public links are written; the token never is.
@@ -47,21 +47,31 @@ def facebook_posts(token: str) -> list[dict]:
             for r in sorted(reels, key=lambda r: r.get("created_time") or "", reverse=True) if r.get("published")][:KEEP_POSTS]
 
 
-def facebook_week(token: str) -> dict:
-    """Views in the last 7 days. The Page's own count (every post, old ones too) where the token may read it,
-    else the views so far of the Reels that went out in the last 7 days. "of" says which."""
+def facebook_views(token: str) -> dict:
+    """The Page's views (every post, old ones too) by day, as far back as Facebook keeps them (about 2 years):
+    the newest day, the last 7 and 30 days, and all of them. "of" is "page"; with no Page count, the 7 days are
+    the views so far of the Reels that went out in them ("of": "reels")."""
     now = dt.datetime.now(dt.timezone.utc)
     for metric in ("page_media_view", "page_video_views"):
+        days: dict[str, int] = {}
         try:
-            data = graph("GET", "me/insights", token, metric=metric, period="day",
-                         since=int((now - dt.timedelta(days=8)).timestamp()), until=int(now.timestamp())).get("data", [])
-            days = [v["value"] for v in data[0]["values"] if isinstance(v.get("value"), int)][-7:] if data else []
-            if len(days) == 7 and sum(days):
-                log(f"facebook: {sum(days)} {metric} in 7 days")
-                return {"views": sum(days), "of": "page"}
-            log(f"facebook: {metric} has {len(days)} days")
-        except Exception as e:  # no right to read it, or the metric is gone
-            log(f"facebook: {metric} not read: {scrub(e)}")
+            for back in range(8):   # windows of 90 days, newest first; Facebook takes at most 93 at once
+                until = now - dt.timedelta(days=90 * back)
+                data = graph("GET", "me/insights", token, metric=metric, period="day",
+                             since=int((until - dt.timedelta(days=90)).timestamp()), until=int(until.timestamp())).get("data", [])
+                got = {v["end_time"]: v["value"] for v in (data[0]["values"] if data else []) if isinstance(v.get("value"), int) and v.get("end_time")}
+                if back and not any(got.values()):
+                    break   # before the Page had views, or past what Facebook keeps
+                days.update(got)
+        except Exception as e:  # no right to read it, the metric is gone, or an older window is refused
+            log(f"facebook: {metric} stopped: {scrub(e)}")
+        order = sorted(days)
+        if len(order) >= 7 and sum(days[d] for d in order[-7:]):
+            last = lambda n: sum(days[d] for d in order[-n:])
+            log(f"facebook: {metric} over {len(order)} days: {last(1)} newest, {last(7)} in 7, {last(30)} in 30, {sum(days.values())} in all")
+            return {"day": last(1), "dayEnd": order[-1], "views": last(7), "month": last(30), "all": sum(days.values()),
+                    "since": next(d for d in order if days[d]), "of": "page"}
+        log(f"facebook: {metric} has {len(order)} days")
     reels = graph("GET", "me/video_reels", token, limit=60, fields="created_time,published,views").get("data", [])
     since = (now - dt.timedelta(days=7)).isoformat()[:19]   # both in UTC
     out = [r["views"] for r in reels if r.get("published") and (r.get("created_time") or "") >= since and isinstance(r.get("views"), int)]
@@ -108,9 +118,9 @@ def collect(old: dict, token: str, user: str) -> tuple[dict, list[str]]:
             print(f"::warning::{name} posts: {scrub(e)}", flush=True)
         if name == "facebook":
             try:
-                part["week"] = {**facebook_week(token), "at": stamp()}
+                part["week"] = {**facebook_views(token), "at": stamp()}
             except Exception as e:
-                print(f"::warning::{name} 7-day views: {scrub(e)}", flush=True)
+                print(f"::warning::{name} views: {scrub(e)}", flush=True)
         if part:
             new[name] = part
     # One row a day (New York time), the day's last reading: [date, facebook, instagram]
