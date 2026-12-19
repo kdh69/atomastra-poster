@@ -1,21 +1,21 @@
 {
- "at": "2026-12-19T04:28:15+00:00",
+ "at": "2026-12-19T04:43:46+00:00",
  "facebook": {
-  "followers": 8488,
+  "followers": 8489,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-19T04:28:15+00:00",
+  "at": "2026-12-19T04:43:46+00:00",
   "posts": [
    {
     "posted": "2026-12-18T23:00:28+0000",
-    "views": 1831,
-    "likes": 23,
+    "views": 2006,
+    "likes": 26,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1647951687397435/"
    },
    {
     "posted": "2026-12-18T16:00:31+0000",
-    "views": 3347,
-    "likes": 34,
+    "views": 3468,
+    "likes": 35,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1972735927026193/"
    },
@@ -35,7 +35,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 24122,
+    "views": 24174,
     "likes": 280,
     "comments": 17,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -56,7 +56,7 @@
    },
    {
     "posted": "2026-12-15T16:00:43+0000",
-    "views": 5001,
+    "views": 5002,
     "likes": 49,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2200884850502267/"
@@ -77,30 +77,30 @@
    }
   ],
   "week": {
-   "day": 16623,
+   "day": 16912,
    "dayEnd": "2026-12-19T08:00:00+0000",
-   "views": 150297,
-   "month": 1378669,
-   "all": 1383612,
+   "views": 150586,
+   "month": 1378958,
+   "all": 1383901,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-19T04:28:17+00:00"
+   "at": "2026-12-19T04:43:48+00:00"
   }
  },
  "instagram": {
   "followers": 410,
-  "at": "2026-12-19T04:28:18+00:00",
+  "at": "2026-12-19T04:43:49+00:00",
   "posts": [
    {
     "posted": "2026-12-18T23:00:51+0000",
-    "views": 1470,
+    "views": 1476,
     "likes": 33,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhG4lIYo8JT/"
    },
    {
     "posted": "2026-12-18T16:01:16+0000",
-    "views": 1258,
+    "views": 1260,
     "likes": 25,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhGIhjKCdA3/"
@@ -171,7 +171,7 @@
   ],
   [
    "2026-12-18",
-   8488,
+   8489,
    410
   ]
  ]
