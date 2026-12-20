@@ -1,34 +1,34 @@
 {
- "at": "2026-12-20T01:33:58+00:00",
+ "at": "2026-12-20T01:49:33+00:00",
  "facebook": {
   "followers": 8560,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-20T01:33:58+00:00",
+  "at": "2026-12-20T01:49:33+00:00",
   "posts": [
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 771,
-    "likes": 8,
+    "views": 836,
+    "likes": 9,
     "comments": 2,
     "link": "https://www.facebook.com/reel/2255768425339238/"
    },
    {
     "posted": "2026-12-19T16:00:28+0000",
-    "views": 3709,
+    "views": 3786,
     "likes": 38,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2911506555967918/"
    },
    {
     "posted": "2026-12-18T23:00:28+0000",
-    "views": 6242,
+    "views": 6248,
     "likes": 82,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1647951687397435/"
    },
    {
     "posted": "2026-12-18T16:00:31+0000",
-    "views": 5230,
+    "views": 5231,
     "likes": 57,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1972735927026193/"
@@ -49,7 +49,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 25975,
+    "views": 25986,
     "likes": 303,
     "comments": 17,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,19 +77,19 @@
    }
   ],
   "week": {
-   "day": 11936,
+   "day": 12095,
    "dayEnd": "2026-12-20T08:00:00+0000",
-   "views": 143765,
-   "month": 1384175,
-   "all": 1400591,
+   "views": 143924,
+   "month": 1384334,
+   "all": 1400750,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-20T01:34:01+00:00"
+   "at": "2026-12-20T01:49:36+00:00"
   }
  },
  "instagram": {
   "followers": 415,
-  "at": "2026-12-20T01:34:01+00:00",
+  "at": "2026-12-20T01:49:36+00:00",
   "posts": [
    {
     "posted": "2026-12-19T23:01:01+0000",
@@ -100,7 +100,7 @@
    },
    {
     "posted": "2026-12-19T16:00:57+0000",
-    "views": 1387,
+    "views": 1388,
     "likes": 46,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhItT1dx1G9/"
