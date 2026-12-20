@@ -1,27 +1,27 @@
 {
- "at": "2026-12-20T04:42:05+00:00",
+ "at": "2026-12-20T04:57:45+00:00",
  "facebook": {
-  "followers": 8564,
+  "followers": 8565,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-20T04:42:05+00:00",
+  "at": "2026-12-20T04:57:45+00:00",
   "posts": [
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 1999,
+    "views": 2091,
     "likes": 22,
     "comments": 2,
     "link": "https://www.facebook.com/reel/2255768425339238/"
    },
    {
     "posted": "2026-12-19T16:00:28+0000",
-    "views": 4925,
-    "likes": 43,
+    "views": 4935,
+    "likes": 44,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2911506555967918/"
    },
    {
     "posted": "2026-12-18T23:00:28+0000",
-    "views": 6347,
+    "views": 6353,
     "likes": 85,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1647951687397435/"
@@ -49,7 +49,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26122,
+    "views": 26137,
     "likes": 305,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,30 +77,30 @@
    }
   ],
   "week": {
-   "day": 15068,
+   "day": 15214,
    "dayEnd": "2026-12-20T08:00:00+0000",
-   "views": 146897,
-   "month": 1387309,
-   "all": 1403725,
+   "views": 147043,
+   "month": 1387455,
+   "all": 1403871,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-20T04:42:07+00:00"
+   "at": "2026-12-20T04:57:47+00:00"
   }
  },
  "instagram": {
   "followers": 416,
-  "at": "2026-12-20T04:42:08+00:00",
+  "at": "2026-12-20T04:57:47+00:00",
   "posts": [
    {
     "posted": "2026-12-19T23:01:01+0000",
-    "views": 153,
+    "views": 155,
     "likes": 1,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhJdZdGhHWB/"
    },
    {
     "posted": "2026-12-19T16:00:57+0000",
-    "views": 1410,
+    "views": 1416,
     "likes": 47,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhItT1dx1G9/"
@@ -176,7 +176,7 @@
   ],
   [
    "2026-12-19",
-   8564,
+   8565,
    416
   ]
  ]
