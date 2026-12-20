@@ -1,20 +1,20 @@
 {
- "at": "2026-12-20T14:35:40+00:00",
+ "at": "2026-12-20T14:51:13+00:00",
  "facebook": {
   "followers": 8585,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-20T14:35:40+00:00",
+  "at": "2026-12-20T14:51:14+00:00",
   "posts": [
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 5004,
+    "views": 5038,
     "likes": 46,
     "comments": 2,
     "link": "https://www.facebook.com/reel/2255768425339238/"
    },
    {
     "posted": "2026-12-19T16:00:28+0000",
-    "views": 5200,
+    "views": 5207,
     "likes": 46,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2911506555967918/"
@@ -28,7 +28,7 @@
    },
    {
     "posted": "2026-12-18T16:00:31+0000",
-    "views": 5257,
+    "views": 5258,
     "likes": 60,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1972735927026193/"
@@ -49,7 +49,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26422,
+    "views": 26429,
     "likes": 309,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,19 +77,19 @@
    }
   ],
   "week": {
-   "day": 2179,
+   "day": 2228,
    "dayEnd": "2026-12-21T08:00:00+0000",
-   "views": 126030,
-   "month": 1391244,
-   "all": 1408629,
+   "views": 126079,
+   "month": 1391293,
+   "all": 1408678,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-20T14:35:44+00:00"
+   "at": "2026-12-20T14:51:17+00:00"
   }
  },
  "instagram": {
   "followers": 415,
-  "at": "2026-12-20T14:35:45+00:00",
+  "at": "2026-12-20T14:51:18+00:00",
   "posts": [
    {
     "posted": "2026-12-19T23:01:01+0000",
@@ -100,7 +100,7 @@
    },
    {
     "posted": "2026-12-19T16:00:57+0000",
-    "views": 1533,
+    "views": 1535,
     "likes": 48,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhItT1dx1G9/"
@@ -135,7 +135,7 @@
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4695,
+    "views": 4697,
     "likes": 92,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
