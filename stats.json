@@ -1,27 +1,27 @@
 {
- "at": "2026-12-21T05:23:17+00:00",
+ "at": "2026-12-21T05:39:14+00:00",
  "facebook": {
-  "followers": 8611,
+  "followers": 8612,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-21T05:23:17+00:00",
+  "at": "2026-12-21T05:39:15+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 3231,
-    "likes": 40,
+    "views": 3411,
+    "likes": 41,
     "comments": 1,
     "link": "https://www.facebook.com/reel/2137615996869277/"
    },
    {
     "posted": "2026-12-20T16:00:39+0000",
-    "views": 2597,
+    "views": 2656,
     "likes": 18,
     "comments": 1,
     "link": "https://www.facebook.com/reel/4503223046612799/"
    },
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 5397,
+    "views": 5398,
     "likes": 52,
     "comments": 4,
     "link": "https://www.facebook.com/reel/2255768425339238/"
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26842,
+    "views": 26848,
     "likes": 311,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,31 +77,31 @@
    }
   ],
   "week": {
-   "day": 10336,
+   "day": 10550,
    "dayEnd": "2026-12-21T08:00:00+0000",
-   "views": 134203,
-   "month": 1399418,
-   "all": 1416803,
+   "views": 134417,
+   "month": 1399632,
+   "all": 1417017,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-21T05:23:21+00:00"
+   "at": "2026-12-21T05:39:18+00:00"
   }
  },
  "instagram": {
   "followers": 424,
-  "at": "2026-12-21T05:23:21+00:00",
+  "at": "2026-12-21T05:39:18+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 2192,
+    "views": 2232,
     "likes": 58,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
    },
    {
     "posted": "2026-12-20T16:01:11+0000",
-    "views": 1155,
-    "likes": 37,
+    "views": 1178,
+    "likes": 39,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhLSIBiBp78/"
    },
@@ -186,7 +186,7 @@
   ],
   [
    "2026-12-21",
-   8611,
+   8612,
    424
   ]
  ]
