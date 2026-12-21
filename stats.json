@@ -1,13 +1,13 @@
 {
- "at": "2026-12-21T11:53:46+00:00",
+ "at": "2026-12-21T12:09:19+00:00",
  "facebook": {
   "followers": 8627,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-21T11:53:47+00:00",
+  "at": "2026-12-21T12:09:20+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 6065,
+    "views": 6088,
     "likes": 75,
     "comments": 5,
     "link": "https://www.facebook.com/reel/2137615996869277/"
@@ -21,7 +21,7 @@
    },
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 5431,
+    "views": 5432,
     "likes": 52,
     "comments": 4,
     "link": "https://www.facebook.com/reel/2255768425339238/"
@@ -42,7 +42,7 @@
    },
    {
     "posted": "2026-12-18T16:00:31+0000",
-    "views": 5292,
+    "views": 5293,
     "likes": 60,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1972735927026193/"
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26892,
+    "views": 26893,
     "likes": 313,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,31 +77,31 @@
    }
   ],
   "week": {
-   "day": 1543,
+   "day": 1580,
    "dayEnd": "2026-12-22T08:00:00+0000",
-   "views": 110857,
-   "month": 1403441,
-   "all": 1421434,
+   "views": 110894,
+   "month": 1403478,
+   "all": 1421471,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-21T11:53:50+00:00"
+   "at": "2026-12-21T12:09:22+00:00"
   }
  },
  "instagram": {
-  "followers": 427,
-  "at": "2026-12-21T11:53:51+00:00",
+  "followers": 428,
+  "at": "2026-12-21T12:09:23+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 3699,
-    "likes": 79,
+    "views": 3750,
+    "likes": 81,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
    },
    {
     "posted": "2026-12-20T16:01:11+0000",
-    "views": 1221,
-    "likes": 41,
+    "views": 1224,
+    "likes": 42,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhLSIBiBp78/"
    },
@@ -187,7 +187,7 @@
   [
    "2026-12-21",
    8627,
-   427
+   428
   ]
  ]
 }
