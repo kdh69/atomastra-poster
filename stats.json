@@ -1,20 +1,20 @@
 {
- "at": "2026-12-21T13:43:21+00:00",
+ "at": "2026-12-21T13:59:10+00:00",
  "facebook": {
   "followers": 8627,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-21T13:43:21+00:00",
+  "at": "2026-12-21T13:59:10+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 6210,
+    "views": 6223,
     "likes": 77,
     "comments": 5,
     "link": "https://www.facebook.com/reel/2137615996869277/"
    },
    {
     "posted": "2026-12-20T16:00:39+0000",
-    "views": 3702,
+    "views": 3704,
     "likes": 31,
     "comments": 1,
     "link": "https://www.facebook.com/reel/4503223046612799/"
@@ -49,7 +49,7 @@
    },
    {
     "posted": "2026-12-17T23:00:23+0000",
-    "views": 3081,
+    "views": 3082,
     "likes": 18,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1486647156208743/"
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26909,
+    "views": 26912,
     "likes": 313,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,24 +77,24 @@
    }
   ],
   "week": {
-   "day": 1839,
+   "day": 1875,
    "dayEnd": "2026-12-22T08:00:00+0000",
-   "views": 111153,
-   "month": 1403737,
-   "all": 1421730,
+   "views": 111190,
+   "month": 1403774,
+   "all": 1421767,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-21T13:43:25+00:00"
+   "at": "2026-12-21T13:59:13+00:00"
   }
  },
  "instagram": {
-  "followers": 429,
-  "at": "2026-12-21T13:43:25+00:00",
+  "followers": 428,
+  "at": "2026-12-21T13:59:13+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 4124,
-    "likes": 85,
+    "views": 4180,
+    "likes": 86,
     "comments": 3,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
    },
@@ -107,8 +107,8 @@
    },
    {
     "posted": "2026-12-19T23:01:01+0000",
-    "views": 224,
-    "likes": 4,
+    "views": 226,
+    "likes": 5,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhJdZdGhHWB/"
    },
@@ -187,7 +187,7 @@
   [
    "2026-12-21",
    8627,
-   429
+   428
   ]
  ]
 }
