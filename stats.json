@@ -1,21 +1,21 @@
 {
- "at": "2026-12-21T10:51:17+00:00",
+ "at": "2026-12-21T11:06:48+00:00",
  "facebook": {
   "followers": 8627,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-21T10:51:17+00:00",
+  "at": "2026-12-21T11:06:48+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 5978,
+    "views": 5992,
     "likes": 73,
-    "comments": 4,
+    "comments": 5,
     "link": "https://www.facebook.com/reel/2137615996869277/"
    },
    {
     "posted": "2026-12-20T16:00:39+0000",
-    "views": 3667,
-    "likes": 30,
+    "views": 3673,
+    "likes": 31,
     "comments": 1,
     "link": "https://www.facebook.com/reel/4503223046612799/"
    },
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26882,
+    "views": 26886,
     "likes": 312,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,23 +77,23 @@
    }
   ],
   "week": {
-   "day": 1297,
+   "day": 1399,
    "dayEnd": "2026-12-22T08:00:00+0000",
-   "views": 110610,
-   "month": 1403194,
-   "all": 1421187,
+   "views": 110713,
+   "month": 1403297,
+   "all": 1421290,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-21T10:51:20+00:00"
+   "at": "2026-12-21T11:06:51+00:00"
   }
  },
  "instagram": {
   "followers": 427,
-  "at": "2026-12-21T10:51:20+00:00",
+  "at": "2026-12-21T11:06:52+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 3499,
+    "views": 3536,
     "likes": 75,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
@@ -121,7 +121,7 @@
    },
    {
     "posted": "2026-12-18T23:00:51+0000",
-    "views": 1722,
+    "views": 1723,
     "likes": 47,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhG4lIYo8JT/"
@@ -149,7 +149,7 @@
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4740,
+    "views": 4742,
     "likes": 96,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
