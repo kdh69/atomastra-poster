@@ -1,27 +1,27 @@
 {
- "at": "2026-12-21T12:40:37+00:00",
+ "at": "2026-12-21T12:56:10+00:00",
  "facebook": {
   "followers": 8627,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-21T12:40:38+00:00",
+  "at": "2026-12-21T12:56:10+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 6120,
+    "views": 6133,
     "likes": 76,
     "comments": 5,
     "link": "https://www.facebook.com/reel/2137615996869277/"
    },
    {
     "posted": "2026-12-20T16:00:39+0000",
-    "views": 3692,
+    "views": 3694,
     "likes": 31,
     "comments": 1,
     "link": "https://www.facebook.com/reel/4503223046612799/"
    },
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 5433,
+    "views": 5434,
     "likes": 52,
     "comments": 4,
     "link": "https://www.facebook.com/reel/2255768425339238/"
@@ -63,7 +63,7 @@
    },
    {
     "posted": "2026-12-16T23:00:27+0000",
-    "views": 26898,
+    "views": 26900,
     "likes": 313,
     "comments": 20,
     "link": "https://www.facebook.com/reel/1059320809752335/"
@@ -77,23 +77,23 @@
    }
   ],
   "week": {
-   "day": 1651,
+   "day": 1698,
    "dayEnd": "2026-12-22T08:00:00+0000",
-   "views": 110965,
-   "month": 1403549,
-   "all": 1421542,
+   "views": 111012,
+   "month": 1403596,
+   "all": 1421589,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-21T12:40:40+00:00"
+   "at": "2026-12-21T12:56:13+00:00"
   }
  },
  "instagram": {
-  "followers": 428,
-  "at": "2026-12-21T12:40:40+00:00",
+  "followers": 429,
+  "at": "2026-12-21T12:56:14+00:00",
   "posts": [
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 3883,
+    "views": 3953,
     "likes": 84,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
@@ -149,7 +149,7 @@
    },
    {
     "posted": "2026-12-16T23:00:55+0000",
-    "views": 4750,
+    "views": 4752,
     "likes": 98,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhBu_fSBVyV/"
@@ -187,7 +187,7 @@
   [
    "2026-12-21",
    8627,
-   428
+   429
   ]
  ]
 }
