@@ -1,69 +1,69 @@
 {
- "at": "2026-12-22T23:05:09+00:00",
+ "at": "2026-12-22T23:20:42+00:00",
  "facebook": {
-  "followers": 9591,
+  "followers": 9606,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-22T23:05:10+00:00",
+  "at": "2026-12-22T23:20:42+00:00",
   "posts": [
    {
     "posted": "2026-12-22T23:00:18+0000",
-    "views": 57,
+    "views": 252,
     "likes": 0,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1132385783136623/"
    },
    {
     "posted": "2026-12-22T16:00:22+0000",
-    "views": 2705,
+    "views": 2829,
     "likes": 30,
     "comments": 1,
     "link": "https://www.facebook.com/reel/2187474255465330/"
    },
    {
     "posted": "2026-12-21T23:00:54+0000",
-    "views": 5942,
+    "views": 5949,
     "likes": 19,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1658702555193617/"
    },
    {
     "posted": "2026-12-21T16:00:45+0000",
-    "views": 5858,
+    "views": 5880,
     "likes": 59,
     "comments": 5,
     "link": "https://www.facebook.com/reel/1982571379820494/"
    },
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 229582,
-    "likes": 2672,
-    "comments": 76,
+    "views": 233828,
+    "likes": 2709,
+    "comments": 78,
     "link": "https://www.facebook.com/reel/2137615996869277/"
    },
    {
     "posted": "2026-12-20T16:00:39+0000",
-    "views": 4003,
+    "views": 4005,
     "likes": 37,
     "comments": 1,
     "link": "https://www.facebook.com/reel/4503223046612799/"
    },
    {
     "posted": "2026-12-19T23:00:42+0000",
-    "views": 5773,
+    "views": 5775,
     "likes": 60,
     "comments": 5,
     "link": "https://www.facebook.com/reel/2255768425339238/"
    },
    {
     "posted": "2026-12-19T16:00:28+0000",
-    "views": 5444,
+    "views": 5446,
     "likes": 52,
     "comments": 0,
     "link": "https://www.facebook.com/reel/2911506555967918/"
    },
    {
     "posted": "2026-12-18T23:00:28+0000",
-    "views": 6817,
+    "views": 6820,
     "likes": 97,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1647951687397435/"
@@ -77,37 +77,37 @@
    }
   ],
   "week": {
-   "day": 161616,
+   "day": 165187,
    "dayEnd": "2026-12-23T08:00:00+0000",
-   "views": 332225,
-   "month": 1640117,
-   "all": 1660094,
+   "views": 335797,
+   "month": 1643689,
+   "all": 1663666,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-22T23:05:12+00:00"
+   "at": "2026-12-22T23:20:45+00:00"
   }
  },
  "instagram": {
-  "followers": 490,
-  "at": "2026-12-22T23:05:13+00:00",
+  "followers": 491,
+  "at": "2026-12-22T23:20:46+00:00",
   "posts": [
    {
     "posted": "2026-12-22T23:00:58+0000",
-    "views": 1,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhRLwSVxLzy/"
    },
    {
     "posted": "2026-12-22T16:01:29+0000",
-    "views": 3368,
-    "likes": 62,
-    "comments": 2,
+    "views": 3416,
+    "likes": 63,
+    "comments": 3,
     "link": "https://www.instagram.com/reel/DhQbtkNpMy4/"
    },
    {
     "posted": "2026-12-21T23:01:26+0000",
-    "views": 1922,
+    "views": 1925,
     "likes": 29,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhOnA7zJp6z/"
@@ -121,8 +121,8 @@
    },
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 28441,
-    "likes": 365,
+    "views": 28904,
+    "likes": 370,
     "comments": 9,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
    },
@@ -142,21 +142,21 @@
    },
    {
     "posted": "2026-12-19T16:00:57+0000",
-    "views": 1616,
+    "views": 1618,
     "likes": 48,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhItT1dx1G9/"
    },
    {
     "posted": "2026-12-18T23:00:51+0000",
-    "views": 1759,
+    "views": 1760,
     "likes": 47,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhG4lIYo8JT/"
    },
    {
     "posted": "2026-12-18T16:01:16+0000",
-    "views": 1380,
+    "views": 1381,
     "likes": 27,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhGIhjKCdA3/"
@@ -191,8 +191,8 @@
   ],
   [
    "2026-12-22",
-   9591,
-   490
+   9606,
+   491
   ]
  ]
 }
