@@ -1,48 +1,48 @@
 {
- "at": "2026-12-23T09:45:40+00:00",
+ "at": "2026-12-23T10:01:08+00:00",
  "facebook": {
-  "followers": 9930,
+  "followers": 9935,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-23T09:45:41+00:00",
+  "at": "2026-12-23T10:01:08+00:00",
   "posts": [
    {
     "posted": "2026-12-22T23:00:18+0000",
-    "views": 1560,
+    "views": 1598,
     "likes": 4,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1132385783136623/"
    },
    {
     "posted": "2026-12-22T16:00:22+0000",
-    "views": 7504,
-    "likes": 95,
+    "views": 7551,
+    "likes": 96,
     "comments": 1,
     "link": "https://www.facebook.com/reel/2187474255465330/"
    },
    {
     "posted": "2026-12-21T23:00:54+0000",
-    "views": 6092,
+    "views": 6093,
     "likes": 20,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1658702555193617/"
    },
    {
     "posted": "2026-12-21T16:00:45+0000",
-    "views": 6173,
+    "views": 6177,
     "likes": 60,
     "comments": 5,
     "link": "https://www.facebook.com/reel/1982571379820494/"
    },
    {
     "posted": "2026-12-20T23:00:14+0000",
-    "views": 346595,
-    "likes": 3928,
+    "views": 348608,
+    "likes": 3949,
     "comments": 105,
     "link": "https://www.facebook.com/reel/2137615996869277/"
    },
    {
     "posted": "2026-12-20T16:00:39+0000",
-    "views": 4073,
+    "views": 4074,
     "likes": 38,
     "comments": 1,
     "link": "https://www.facebook.com/reel/4503223046612799/"
@@ -77,86 +77,86 @@
    }
   ],
   "week": {
-   "day": 8847,
+   "day": 10274,
    "dayEnd": "2026-12-24T08:00:00+0000",
-   "views": 445882,
-   "month": 1766783,
-   "all": 1788004,
+   "views": 447311,
+   "month": 1768212,
+   "all": 1789433,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-23T09:45:43+00:00"
+   "at": "2026-12-23T10:01:11+00:00"
   }
  },
  "instagram": {
-  "followers": 560,
-  "at": "2026-12-23T09:45:43+00:00",
+  "followers": 561,
+  "at": "2026-12-23T10:01:12+00:00",
   "posts": [
    {
     "posted": "2026-12-22T23:00:58+0000",
-    "views": 1218,
+    "views": 1221,
     "likes": 10,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhRLwSVxLzy/"
    },
    {
     "posted": "2026-12-22T16:01:29+0000",
-    "views": 5515,
-    "likes": 95,
+    "views": 5548,
+    "likes": 96,
     "comments": 9,
     "link": "https://www.instagram.com/reel/DhQbtkNpMy4/"
    },
    {
     "posted": "2026-12-21T23:01:26+0000",
-    "views": 1997,
+    "views": 1999,
     "likes": 29,
     "comments": 2,
     "link": "https://www.instagram.com/reel/DhOnA7zJp6z/"
    },
    {
     "posted": "2026-12-21T16:01:32+0000",
-    "views": 1271,
+    "views": 1273,
     "likes": 43,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhN28Kzn9Ry/"
    },
    {
     "posted": "2026-12-20T23:00:49+0000",
-    "views": 47877,
-    "likes": 651,
+    "views": 48221,
+    "likes": 656,
     "comments": 13,
     "link": "https://www.instagram.com/reel/DhMCJZyvLKB/"
    },
    {
     "posted": "2026-12-20T16:01:11+0000",
-    "views": 1331,
+    "views": 1334,
     "likes": 43,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhLSIBiBp78/"
    },
    {
     "posted": "2026-12-19T23:01:01+0000",
-    "views": 292,
+    "views": 296,
     "likes": 6,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhJdZdGhHWB/"
    },
    {
     "posted": "2026-12-19T16:00:57+0000",
-    "views": 1656,
+    "views": 1659,
     "likes": 48,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhItT1dx1G9/"
    },
    {
     "posted": "2026-12-18T23:00:51+0000",
-    "views": 1792,
+    "views": 1797,
     "likes": 48,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhG4lIYo8JT/"
    },
    {
     "posted": "2026-12-18T16:01:16+0000",
-    "views": 1408,
+    "views": 1410,
     "likes": 28,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhGIhjKCdA3/"
@@ -196,8 +196,8 @@
   ],
   [
    "2026-12-23",
-   9930,
-   560
+   9935,
+   561
   ]
  ]
 }
