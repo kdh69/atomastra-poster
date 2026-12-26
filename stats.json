@@ -1,76 +1,76 @@
 {
- "at": "2026-12-26T06:13:39+00:00",
+ "at": "2026-12-26T06:29:27+00:00",
  "facebook": {
-  "followers": 10803,
+  "followers": 10804,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-26T06:13:39+00:00",
+  "at": "2026-12-26T06:29:28+00:00",
   "posts": [
    {
     "posted": "2026-12-25T23:00:15+0000",
-    "views": 3038,
+    "views": 3078,
     "likes": 25,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1439463628266134/"
    },
    {
     "posted": "2026-12-25T16:00:32+0000",
-    "views": 5609,
-    "likes": 61,
+    "views": 5613,
+    "likes": 62,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1670883570723812/"
    },
    {
     "posted": "2026-12-24T23:01:02+0000",
-    "views": 5875,
+    "views": 5877,
     "likes": 50,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1217327807393268/"
    },
    {
     "posted": "2026-12-24T16:00:42+0000",
-    "views": 47142,
+    "views": 47159,
     "likes": 494,
     "comments": 11,
     "link": "https://www.facebook.com/reel/3231352967208325/"
    },
    {
     "posted": "2026-12-23T23:01:06+0000",
-    "views": 2297,
+    "views": 2298,
     "likes": 43,
     "comments": 2,
     "link": "https://www.facebook.com/reel/1725784425579550/"
    },
    {
     "posted": "2026-12-23T18:10:04+0000",
-    "views": 5661,
+    "views": 5662,
     "likes": 50,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1540545551509725/"
    },
    {
     "posted": "2026-12-22T23:00:18+0000",
-    "views": 3401,
+    "views": 3402,
     "likes": 11,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1132385783136623/"
    },
    {
     "posted": "2026-12-22T16:00:22+0000",
-    "views": 12973,
+    "views": 12981,
     "likes": 154,
     "comments": 3,
     "link": "https://www.facebook.com/reel/2187474255465330/"
    },
    {
     "posted": "2026-12-21T23:00:54+0000",
-    "views": 6442,
+    "views": 6443,
     "likes": 23,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1658702555193617/"
    },
    {
     "posted": "2026-12-21T16:00:45+0000",
-    "views": 6658,
+    "views": 6659,
     "likes": 65,
     "comments": 5,
     "link": "https://www.facebook.com/reel/1982571379820494/"
@@ -84,44 +84,44 @@
    "all": 2139470,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-26T06:13:43+00:00"
+   "at": "2026-12-26T06:29:31+00:00"
   }
  },
  "instagram": {
-  "followers": 1315,
-  "at": "2026-12-26T06:13:43+00:00",
+  "followers": 1318,
+  "at": "2026-12-26T06:29:32+00:00",
   "posts": [
    {
     "posted": "2026-12-25T23:00:56+0000",
-    "views": 1473,
+    "views": 1475,
     "likes": 31,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhY6IvHBAz4/"
    },
    {
     "posted": "2026-12-25T16:01:32+0000",
-    "views": 2123,
+    "views": 2138,
     "likes": 45,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhYKG54hS0u/"
    },
    {
     "posted": "2026-12-24T23:01:42+0000",
-    "views": 2720,
+    "views": 2721,
     "likes": 36,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhWVbVvgsA0/"
    },
    {
     "posted": "2026-12-24T16:01:20+0000",
-    "views": 67842,
+    "views": 67920,
     "likes": 1293,
     "comments": 17,
     "link": "https://www.instagram.com/reel/DhVlUbTpas6/"
    },
    {
     "posted": "2026-12-23T23:01:46+0000",
-    "views": 10406,
+    "views": 10414,
     "likes": 180,
     "comments": 4,
     "link": "https://www.instagram.com/reel/DhTwpaclN0L/"
@@ -142,7 +142,7 @@
    },
    {
     "posted": "2026-12-22T16:01:29+0000",
-    "views": 7662,
+    "views": 7663,
     "likes": 141,
     "comments": 10,
     "link": "https://www.instagram.com/reel/DhQbtkNpMy4/"
@@ -156,7 +156,7 @@
    },
    {
     "posted": "2026-12-21T16:01:32+0000",
-    "views": 1517,
+    "views": 1519,
     "likes": 47,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhN28Kzn9Ry/"
@@ -211,8 +211,8 @@
   ],
   [
    "2026-12-26",
-   10803,
-   1315
+   10804,
+   1318
   ]
  ]
 }
