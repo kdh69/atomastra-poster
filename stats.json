@@ -1,48 +1,48 @@
 {
- "at": "2026-12-29T15:30:38+00:00",
+ "at": "2026-12-29T15:46:13+00:00",
  "facebook": {
-  "followers": 11563,
+  "followers": 11565,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-29T15:30:39+00:00",
+  "at": "2026-12-29T15:46:14+00:00",
   "posts": [
    {
     "posted": "2026-12-28T23:00:22+0000",
-    "views": 4979,
+    "views": 4985,
     "likes": 42,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1190179200645980/"
    },
    {
     "posted": "2026-12-28T16:00:29+0000",
-    "views": 5829,
-    "likes": 42,
+    "views": 5835,
+    "likes": 43,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1889093232283862/"
    },
    {
     "posted": "2026-12-27T23:00:44+0000",
-    "views": 11660,
+    "views": 11695,
     "likes": 121,
     "comments": 11,
     "link": "https://www.facebook.com/reel/1511674427582390/"
    },
    {
     "posted": "2026-12-27T16:00:45+0000",
-    "views": 21277,
+    "views": 21379,
     "likes": 249,
     "comments": 9,
     "link": "https://www.facebook.com/reel/853578054517631/"
    },
    {
     "posted": "2026-12-26T23:00:23+0000",
-    "views": 87601,
-    "likes": 1248,
+    "views": 88148,
+    "likes": 1258,
     "comments": 28,
     "link": "https://www.facebook.com/reel/1007837695408097/"
    },
    {
     "posted": "2026-12-26T16:00:51+0000",
-    "views": 5389,
+    "views": 5390,
     "likes": 47,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1740998291008077/"
@@ -77,86 +77,86 @@
    }
   ],
   "week": {
-   "day": 16216,
+   "day": 17368,
    "dayEnd": "2026-12-30T08:00:00+0000",
-   "views": 583087,
-   "month": 2334625,
-   "all": 2362507,
+   "views": 584240,
+   "month": 2335778,
+   "all": 2363660,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-29T15:30:42+00:00"
+   "at": "2026-12-29T15:46:17+00:00"
   }
  },
  "instagram": {
   "followers": 1892,
-  "at": "2026-12-29T15:30:42+00:00",
+  "at": "2026-12-29T15:46:18+00:00",
   "posts": [
    {
     "posted": "2026-12-28T23:01:12+0000",
-    "views": 1931,
+    "views": 1942,
     "likes": 40,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhgohU5BPPr/"
    },
    {
     "posted": "2026-12-28T16:01:20+0000",
-    "views": 2880,
-    "likes": 61,
+    "views": 2905,
+    "likes": 62,
     "comments": 0,
     "link": "https://www.instagram.com/reel/Dhf4eMCMZLj/"
    },
    {
     "posted": "2026-12-27T23:01:21+0000",
-    "views": 105245,
-    "likes": 1478,
+    "views": 105615,
+    "likes": 1484,
     "comments": 66,
     "link": "https://www.instagram.com/reel/DheDxvEnyBf/"
    },
    {
     "posted": "2026-12-27T16:01:41+0000",
-    "views": 9547,
+    "views": 9554,
     "likes": 201,
     "comments": 4,
     "link": "https://www.instagram.com/reel/DhdTtl4xFZi/"
    },
    {
     "posted": "2026-12-26T23:01:12+0000",
-    "views": 7409,
+    "views": 7419,
     "likes": 351,
     "comments": 5,
     "link": "https://www.instagram.com/reel/Dhbe7mRQXHM/"
    },
    {
     "posted": "2026-12-26T16:01:26+0000",
-    "views": 1816,
+    "views": 1820,
     "likes": 33,
     "comments": 1,
     "link": "https://www.instagram.com/reel/Dhau7VwuEh4/"
    },
    {
     "posted": "2026-12-25T23:00:56+0000",
-    "views": 1968,
+    "views": 1970,
     "likes": 38,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhY6IvHBAz4/"
    },
    {
     "posted": "2026-12-25T16:01:32+0000",
-    "views": 3549,
+    "views": 3552,
     "likes": 72,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhYKG54hS0u/"
    },
    {
     "posted": "2026-12-24T23:01:42+0000",
-    "views": 3576,
+    "views": 3577,
     "likes": 45,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhWVbVvgsA0/"
    },
    {
     "posted": "2026-12-24T16:01:20+0000",
-    "views": 77595,
+    "views": 77610,
     "likes": 1538,
     "comments": 24,
     "link": "https://www.instagram.com/reel/DhVlUbTpas6/"
@@ -226,7 +226,7 @@
   ],
   [
    "2026-12-29",
-   11563,
+   11565,
    1892
   ]
  ]
