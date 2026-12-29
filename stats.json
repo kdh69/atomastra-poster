@@ -1,42 +1,42 @@
 {
- "at": "2026-12-29T12:54:24+00:00",
+ "at": "2026-12-29T13:10:03+00:00",
  "facebook": {
-  "followers": 11526,
+  "followers": 11529,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-29T12:54:24+00:00",
+  "at": "2026-12-29T13:10:03+00:00",
   "posts": [
    {
     "posted": "2026-12-28T23:00:22+0000",
-    "views": 4508,
-    "likes": 39,
+    "views": 4610,
+    "likes": 40,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1190179200645980/"
    },
    {
     "posted": "2026-12-28T16:00:29+0000",
-    "views": 5687,
+    "views": 5706,
     "likes": 41,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1889093232283862/"
    },
    {
     "posted": "2026-12-27T23:00:44+0000",
-    "views": 11428,
+    "views": 11448,
     "likes": 117,
     "comments": 11,
     "link": "https://www.facebook.com/reel/1511674427582390/"
    },
    {
     "posted": "2026-12-27T16:00:45+0000",
-    "views": 20130,
-    "likes": 236,
+    "views": 20211,
+    "likes": 237,
     "comments": 9,
     "link": "https://www.facebook.com/reel/853578054517631/"
    },
    {
     "posted": "2026-12-26T23:00:23+0000",
-    "views": 82885,
-    "likes": 1177,
+    "views": 83281,
+    "likes": 1178,
     "comments": 28,
     "link": "https://www.facebook.com/reel/1007837695408097/"
    },
@@ -70,93 +70,93 @@
    },
    {
     "posted": "2026-12-24T16:00:42+0000",
-    "views": 98898,
+    "views": 98907,
     "likes": 825,
     "comments": 18,
     "link": "https://www.facebook.com/reel/3231352967208325/"
    }
   ],
   "week": {
-   "day": 9567,
+   "day": 9970,
    "dayEnd": "2026-12-30T08:00:00+0000",
-   "views": 576426,
-   "month": 2327963,
-   "all": 2355845,
+   "views": 576831,
+   "month": 2328368,
+   "all": 2356250,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-29T12:54:28+00:00"
+   "at": "2026-12-29T13:10:06+00:00"
   }
  },
  "instagram": {
   "followers": 1885,
-  "at": "2026-12-29T12:54:29+00:00",
+  "at": "2026-12-29T13:10:07+00:00",
   "posts": [
    {
     "posted": "2026-12-28T23:01:12+0000",
-    "views": 1812,
+    "views": 1826,
     "likes": 34,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhgohU5BPPr/"
    },
    {
     "posted": "2026-12-28T16:01:20+0000",
-    "views": 2697,
+    "views": 2715,
     "likes": 59,
     "comments": 0,
     "link": "https://www.instagram.com/reel/Dhf4eMCMZLj/"
    },
    {
     "posted": "2026-12-27T23:01:21+0000",
-    "views": 102232,
-    "likes": 1432,
+    "views": 102516,
+    "likes": 1437,
     "comments": 59,
     "link": "https://www.instagram.com/reel/DheDxvEnyBf/"
    },
    {
     "posted": "2026-12-27T16:01:41+0000",
-    "views": 9452,
+    "views": 9457,
     "likes": 197,
     "comments": 4,
     "link": "https://www.instagram.com/reel/DhdTtl4xFZi/"
    },
    {
     "posted": "2026-12-26T23:01:12+0000",
-    "views": 7332,
+    "views": 7335,
     "likes": 345,
     "comments": 5,
     "link": "https://www.instagram.com/reel/Dhbe7mRQXHM/"
    },
    {
     "posted": "2026-12-26T16:01:26+0000",
-    "views": 1803,
+    "views": 1804,
     "likes": 32,
     "comments": 1,
     "link": "https://www.instagram.com/reel/Dhau7VwuEh4/"
    },
    {
     "posted": "2026-12-25T23:00:56+0000",
-    "views": 1957,
+    "views": 1959,
     "likes": 37,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhY6IvHBAz4/"
    },
    {
     "posted": "2026-12-25T16:01:32+0000",
-    "views": 3539,
+    "views": 3542,
     "likes": 71,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhYKG54hS0u/"
    },
    {
     "posted": "2026-12-24T23:01:42+0000",
-    "views": 3563,
+    "views": 3564,
     "likes": 45,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhWVbVvgsA0/"
    },
    {
     "posted": "2026-12-24T16:01:20+0000",
-    "views": 77425,
+    "views": 77440,
     "likes": 1530,
     "comments": 24,
     "link": "https://www.instagram.com/reel/DhVlUbTpas6/"
@@ -226,7 +226,7 @@
   ],
   [
    "2026-12-29",
-   11526,
+   11529,
    1885
   ]
  ]
