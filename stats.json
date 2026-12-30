@@ -1,27 +1,27 @@
 {
- "at": "2026-12-30T20:39:00+00:00",
+ "at": "2026-12-30T20:54:31+00:00",
  "facebook": {
-  "followers": 11891,
+  "followers": 11893,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-30T20:39:00+00:00",
+  "at": "2026-12-30T20:54:31+00:00",
   "posts": [
    {
     "posted": "2026-12-30T16:00:58+0000",
-    "views": 1910,
-    "likes": 40,
-    "comments": 3,
+    "views": 2395,
+    "likes": 45,
+    "comments": 4,
     "link": "https://www.facebook.com/reel/1615785930280399/"
    },
    {
     "posted": "2026-12-29T23:00:18+0000",
-    "views": 22596,
-    "likes": 229,
+    "views": 22920,
+    "likes": 231,
     "comments": 4,
     "link": "https://www.facebook.com/reel/2224726708079581/"
    },
    {
     "posted": "2026-12-29T16:00:21+0000",
-    "views": 6070,
+    "views": 6072,
     "likes": 74,
     "comments": 1,
     "link": "https://www.facebook.com/reel/30256400023954404/"
@@ -42,21 +42,21 @@
    },
    {
     "posted": "2026-12-27T23:00:44+0000",
-    "views": 17102,
+    "views": 17169,
     "likes": 172,
     "comments": 17,
     "link": "https://www.facebook.com/reel/1511674427582390/"
    },
    {
     "posted": "2026-12-27T16:00:45+0000",
-    "views": 26677,
-    "likes": 306,
+    "views": 26706,
+    "likes": 307,
     "comments": 11,
     "link": "https://www.facebook.com/reel/853578054517631/"
    },
    {
     "posted": "2026-12-26T23:00:23+0000",
-    "views": 113900,
+    "views": 113934,
     "likes": 1608,
     "comments": 37,
     "link": "https://www.facebook.com/reel/1007837695408097/"
@@ -77,37 +77,37 @@
    }
   ],
   "week": {
-   "day": 25124,
+   "day": 26062,
    "dayEnd": "2026-12-31T08:00:00+0000",
-   "views": 470243,
-   "month": 2398974,
-   "all": 2437167,
+   "views": 471181,
+   "month": 2399912,
+   "all": 2438105,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-30T20:39:04+00:00"
+   "at": "2026-12-30T20:54:34+00:00"
   }
  },
  "instagram": {
-  "followers": 2088,
-  "at": "2026-12-30T20:39:04+00:00",
+  "followers": 2089,
+  "at": "2026-12-30T20:54:34+00:00",
   "posts": [
    {
     "posted": "2026-12-30T16:01:28+0000",
-    "views": 2777,
-    "likes": 58,
+    "views": 2895,
+    "likes": 60,
     "comments": 3,
     "link": "https://www.instagram.com/reel/DhlCHD3Ras_/"
    },
    {
     "posted": "2026-12-29T23:00:44+0000",
-    "views": 2214,
+    "views": 2218,
     "likes": 62,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhjNT6-H4KR/"
    },
    {
     "posted": "2026-12-29T16:01:22+0000",
-    "views": 4323,
+    "views": 4326,
     "likes": 111,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhidRAuSZaX/"
@@ -128,21 +128,21 @@
    },
    {
     "posted": "2026-12-27T23:01:21+0000",
-    "views": 127848,
-    "likes": 1903,
+    "views": 127985,
+    "likes": 1905,
     "comments": 79,
     "link": "https://www.instagram.com/reel/DheDxvEnyBf/"
    },
    {
     "posted": "2026-12-27T16:01:41+0000",
-    "views": 10502,
+    "views": 10504,
     "likes": 228,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhdTtl4xFZi/"
    },
    {
     "posted": "2026-12-26T23:01:12+0000",
-    "views": 8136,
+    "views": 8141,
     "likes": 389,
     "comments": 5,
     "link": "https://www.instagram.com/reel/Dhbe7mRQXHM/"
@@ -156,7 +156,7 @@
    },
    {
     "posted": "2026-12-25T23:00:56+0000",
-    "views": 2027,
+    "views": 2028,
     "likes": 39,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhY6IvHBAz4/"
@@ -231,8 +231,8 @@
   ],
   [
    "2026-12-30",
-   11891,
-   2088
+   11893,
+   2089
   ]
  ]
 }
