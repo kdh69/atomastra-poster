@@ -1,41 +1,48 @@
 {
- "at": "2026-12-31T22:53:09+00:00",
+ "at": "2026-12-31T23:08:34+00:00",
  "facebook": {
-  "followers": 12110,
+  "followers": 12111,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-31T22:53:10+00:00",
+  "at": "2026-12-31T23:08:35+00:00",
   "posts": [
    {
+    "posted": "2026-12-31T23:00:33+0000",
+    "views": 65,
+    "likes": 0,
+    "comments": 0,
+    "link": "https://www.facebook.com/reel/1256406996758511/"
+   },
+   {
     "posted": "2026-12-31T16:00:56+0000",
-    "views": 771,
+    "views": 851,
     "likes": 9,
     "comments": 2,
     "link": "https://www.facebook.com/reel/29605777172378841/"
    },
    {
     "posted": "2026-12-30T23:00:43+0000",
-    "views": 5111,
+    "views": 5115,
     "likes": 40,
     "comments": 2,
     "link": "https://www.facebook.com/reel/2706591736430577/"
    },
    {
     "posted": "2026-12-30T16:00:58+0000",
-    "views": 8673,
+    "views": 8690,
     "likes": 115,
     "comments": 9,
     "link": "https://www.facebook.com/reel/1615785930280399/"
    },
    {
     "posted": "2026-12-29T23:00:18+0000",
-    "views": 41736,
+    "views": 41833,
     "likes": 386,
     "comments": 6,
     "link": "https://www.facebook.com/reel/2224726708079581/"
    },
    {
     "posted": "2026-12-29T16:00:21+0000",
-    "views": 6222,
+    "views": 6223,
     "likes": 75,
     "comments": 1,
     "link": "https://www.facebook.com/reel/30256400023954404/"
@@ -56,24 +63,17 @@
    },
    {
     "posted": "2026-12-27T23:00:44+0000",
-    "views": 47372,
-    "likes": 461,
+    "views": 47697,
+    "likes": 465,
     "comments": 27,
     "link": "https://www.facebook.com/reel/1511674427582390/"
    },
    {
     "posted": "2026-12-27T16:00:45+0000",
-    "views": 28845,
+    "views": 28872,
     "likes": 329,
     "comments": 11,
     "link": "https://www.facebook.com/reel/853578054517631/"
-   },
-   {
-    "posted": "2026-12-26T23:00:23+0000",
-    "views": 119444,
-    "likes": 1689,
-    "comments": 37,
-    "link": "https://www.facebook.com/reel/1007837695408097/"
    }
   ],
   "week": {
@@ -84,16 +84,23 @@
    "all": 2510852,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-31T22:53:12+00:00"
+   "at": "2026-12-31T23:08:38+00:00"
   }
  },
  "instagram": {
-  "followers": 2217,
-  "at": "2026-12-31T22:53:12+00:00",
+  "followers": 2218,
+  "at": "2026-12-31T23:08:39+00:00",
   "posts": [
    {
+    "posted": "2026-12-31T23:00:59+0000",
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "link": "https://www.instagram.com/reel/DhoW6SBJFPy/"
+   },
+   {
     "posted": "2026-12-31T16:01:57+0000",
-    "views": 1567,
+    "views": 1581,
     "likes": 47,
     "comments": 1,
     "link": "https://www.instagram.com/reel/Dhnm7LaBG3N/"
@@ -107,22 +114,22 @@
    },
    {
     "posted": "2026-12-30T16:01:28+0000",
-    "views": 10681,
+    "views": 10688,
     "likes": 193,
     "comments": 13,
     "link": "https://www.instagram.com/reel/DhlCHD3Ras_/"
    },
    {
     "posted": "2026-12-29T23:00:44+0000",
-    "views": 2441,
+    "views": 2446,
     "likes": 71,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhjNT6-H4KR/"
    },
    {
     "posted": "2026-12-29T16:01:22+0000",
-    "views": 4691,
-    "likes": 119,
+    "views": 4694,
+    "likes": 120,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhidRAuSZaX/"
    },
@@ -142,24 +149,17 @@
    },
    {
     "posted": "2026-12-27T23:01:21+0000",
-    "views": 137752,
-    "likes": 2115,
+    "views": 137852,
+    "likes": 2117,
     "comments": 81,
     "link": "https://www.instagram.com/reel/DheDxvEnyBf/"
    },
    {
     "posted": "2026-12-27T16:01:41+0000",
-    "views": 10855,
+    "views": 10857,
     "likes": 238,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhdTtl4xFZi/"
-   },
-   {
-    "posted": "2026-12-26T23:01:12+0000",
-    "views": 8513,
-    "likes": 401,
-    "comments": 5,
-    "link": "https://www.instagram.com/reel/Dhbe7mRQXHM/"
    }
   ]
  },
@@ -236,8 +236,8 @@
   ],
   [
    "2026-12-31",
-   12110,
-   2217
+   12111,
+   2218
   ]
  ]
 }
