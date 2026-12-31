@@ -1,20 +1,20 @@
 {
- "at": "2026-12-31T23:08:34+00:00",
+ "at": "2026-12-31T23:24:01+00:00",
  "facebook": {
-  "followers": 12111,
+  "followers": 12116,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2026-12-31T23:08:35+00:00",
+  "at": "2026-12-31T23:24:01+00:00",
   "posts": [
    {
     "posted": "2026-12-31T23:00:33+0000",
-    "views": 65,
-    "likes": 0,
+    "views": 242,
+    "likes": 2,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1256406996758511/"
    },
    {
     "posted": "2026-12-31T16:00:56+0000",
-    "views": 851,
+    "views": 904,
     "likes": 9,
     "comments": 2,
     "link": "https://www.facebook.com/reel/29605777172378841/"
@@ -28,21 +28,21 @@
    },
    {
     "posted": "2026-12-30T16:00:58+0000",
-    "views": 8690,
+    "views": 8707,
     "likes": 115,
     "comments": 9,
     "link": "https://www.facebook.com/reel/1615785930280399/"
    },
    {
     "posted": "2026-12-29T23:00:18+0000",
-    "views": 41833,
-    "likes": 386,
+    "views": 41961,
+    "likes": 387,
     "comments": 6,
     "link": "https://www.facebook.com/reel/2224726708079581/"
    },
    {
     "posted": "2026-12-29T16:00:21+0000",
-    "views": 6223,
+    "views": 6225,
     "likes": 75,
     "comments": 1,
     "link": "https://www.facebook.com/reel/30256400023954404/"
@@ -63,72 +63,72 @@
    },
    {
     "posted": "2026-12-27T23:00:44+0000",
-    "views": 47697,
-    "likes": 465,
-    "comments": 27,
+    "views": 48106,
+    "likes": 468,
+    "comments": 28,
     "link": "https://www.facebook.com/reel/1511674427582390/"
    },
    {
     "posted": "2026-12-27T16:00:45+0000",
-    "views": 28872,
-    "likes": 329,
+    "views": 28893,
+    "likes": 330,
     "comments": 11,
     "link": "https://www.facebook.com/reel/853578054517631/"
    }
   ],
   "week": {
-   "day": 43512,
+   "day": 44842,
    "dayEnd": "2027-01-01T08:00:00+0000",
-   "views": 430367,
-   "month": 2354074,
-   "all": 2510852,
+   "views": 431697,
+   "month": 2355404,
+   "all": 2512182,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2026-12-31T23:08:38+00:00"
+   "at": "2026-12-31T23:24:04+00:00"
   }
  },
  "instagram": {
-  "followers": 2218,
-  "at": "2026-12-31T23:08:39+00:00",
+  "followers": 2219,
+  "at": "2026-12-31T23:24:04+00:00",
   "posts": [
    {
     "posted": "2026-12-31T23:00:59+0000",
-    "views": 6,
+    "views": 42,
     "likes": 0,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhoW6SBJFPy/"
    },
    {
     "posted": "2026-12-31T16:01:57+0000",
-    "views": 1581,
+    "views": 1587,
     "likes": 47,
     "comments": 1,
     "link": "https://www.instagram.com/reel/Dhnm7LaBG3N/"
    },
    {
     "posted": "2026-12-30T23:01:06+0000",
-    "views": 439,
+    "views": 443,
     "likes": 14,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhlyJa3spwI/"
    },
    {
     "posted": "2026-12-30T16:01:28+0000",
-    "views": 10688,
+    "views": 10696,
     "likes": 193,
     "comments": 13,
     "link": "https://www.instagram.com/reel/DhlCHD3Ras_/"
    },
    {
     "posted": "2026-12-29T23:00:44+0000",
-    "views": 2446,
+    "views": 2447,
     "likes": 71,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhjNT6-H4KR/"
    },
    {
     "posted": "2026-12-29T16:01:22+0000",
-    "views": 4694,
+    "views": 4695,
     "likes": 120,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhidRAuSZaX/"
@@ -142,21 +142,21 @@
    },
    {
     "posted": "2026-12-28T16:01:20+0000",
-    "views": 3205,
+    "views": 3207,
     "likes": 68,
     "comments": 0,
     "link": "https://www.instagram.com/reel/Dhf4eMCMZLj/"
    },
    {
     "posted": "2026-12-27T23:01:21+0000",
-    "views": 137852,
-    "likes": 2117,
+    "views": 137946,
+    "likes": 2119,
     "comments": 81,
     "link": "https://www.instagram.com/reel/DheDxvEnyBf/"
    },
    {
     "posted": "2026-12-27T16:01:41+0000",
-    "views": 10857,
+    "views": 10860,
     "likes": 238,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhdTtl4xFZi/"
@@ -236,8 +236,8 @@
   ],
   [
    "2026-12-31",
-   12111,
-   2218
+   12116,
+   2219
   ]
  ]
 }
