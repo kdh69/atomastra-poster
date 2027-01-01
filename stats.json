@@ -1,106 +1,106 @@
 {
- "at": "2027-01-01T10:30:52+00:00",
+ "at": "2027-01-01T10:46:38+00:00",
  "facebook": {
-  "followers": 12261,
+  "followers": 12262,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2027-01-01T10:30:52+00:00",
+  "at": "2027-01-01T10:46:38+00:00",
   "posts": [
    {
     "posted": "2026-12-31T23:00:33+0000",
-    "views": 7521,
+    "views": 7551,
     "likes": 80,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1256406996758511/"
    },
    {
     "posted": "2026-12-31T16:00:56+0000",
-    "views": 5060,
+    "views": 5073,
     "likes": 45,
     "comments": 6,
     "link": "https://www.facebook.com/reel/29605777172378841/"
    },
    {
     "posted": "2026-12-30T23:00:43+0000",
-    "views": 5187,
+    "views": 5188,
     "likes": 40,
     "comments": 2,
     "link": "https://www.facebook.com/reel/2706591736430577/"
    },
    {
     "posted": "2026-12-30T16:00:58+0000",
-    "views": 9085,
+    "views": 9086,
     "likes": 124,
     "comments": 9,
     "link": "https://www.facebook.com/reel/1615785930280399/"
    },
    {
     "posted": "2026-12-29T23:00:18+0000",
-    "views": 44882,
+    "views": 44952,
     "likes": 416,
     "comments": 7,
     "link": "https://www.facebook.com/reel/2224726708079581/"
    },
    {
     "posted": "2026-12-29T16:00:21+0000",
-    "views": 6276,
-    "likes": 75,
+    "views": 6278,
+    "likes": 76,
     "comments": 1,
     "link": "https://www.facebook.com/reel/30256400023954404/"
    },
    {
     "posted": "2026-12-28T23:00:22+0000",
-    "views": 5503,
-    "likes": 50,
+    "views": 5505,
+    "likes": 51,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1190179200645980/"
    },
    {
     "posted": "2026-12-28T16:00:29+0000",
-    "views": 6122,
+    "views": 6124,
     "likes": 45,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1889093232283862/"
    },
    {
     "posted": "2026-12-27T23:00:44+0000",
-    "views": 59331,
+    "views": 59510,
     "likes": 582,
     "comments": 33,
     "link": "https://www.facebook.com/reel/1511674427582390/"
    },
    {
     "posted": "2026-12-27T16:00:45+0000",
-    "views": 29516,
+    "views": 29522,
     "likes": 338,
     "comments": 11,
     "link": "https://www.facebook.com/reel/853578054517631/"
    }
   ],
   "week": {
-   "day": 5147,
+   "day": 5957,
    "dayEnd": "2027-01-02T08:00:00+0000",
-   "views": 411213,
-   "month": 2293394,
-   "all": 2552963,
+   "views": 412028,
+   "month": 2294209,
+   "all": 2553778,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2027-01-01T10:30:55+00:00"
+   "at": "2027-01-01T10:46:41+00:00"
   }
  },
  "instagram": {
   "followers": 2256,
-  "at": "2027-01-01T10:30:55+00:00",
+  "at": "2027-01-01T10:46:41+00:00",
   "posts": [
    {
     "posted": "2026-12-31T23:00:59+0000",
-    "views": 1770,
+    "views": 1777,
     "likes": 52,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhoW6SBJFPy/"
    },
    {
     "posted": "2026-12-31T16:01:57+0000",
-    "views": 1990,
+    "views": 1997,
     "likes": 51,
     "comments": 2,
     "link": "https://www.instagram.com/reel/Dhnm7LaBG3N/"
@@ -121,14 +121,14 @@
    },
    {
     "posted": "2026-12-29T23:00:44+0000",
-    "views": 2491,
+    "views": 2492,
     "likes": 71,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhjNT6-H4KR/"
    },
    {
     "posted": "2026-12-29T16:01:22+0000",
-    "views": 4736,
+    "views": 4738,
     "likes": 123,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhidRAuSZaX/"
@@ -149,14 +149,14 @@
    },
    {
     "posted": "2026-12-27T23:01:21+0000",
-    "views": 141542,
-    "likes": 2183,
+    "views": 141613,
+    "likes": 2185,
     "comments": 82,
     "link": "https://www.instagram.com/reel/DheDxvEnyBf/"
    },
    {
     "posted": "2026-12-27T16:01:41+0000",
-    "views": 10998,
+    "views": 11000,
     "likes": 240,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhdTtl4xFZi/"
@@ -241,7 +241,7 @@
   ],
   [
    "2027-01-01",
-   12261,
+   12262,
    2256
   ]
  ]
