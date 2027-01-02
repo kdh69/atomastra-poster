@@ -1,27 +1,27 @@
 {
- "at": "2027-01-02T03:17:02+00:00",
+ "at": "2027-01-02T03:32:47+00:00",
  "facebook": {
-  "followers": 12487,
+  "followers": 12495,
   "link": "https://www.facebook.com/1371709709369531",
-  "at": "2027-01-02T03:17:02+00:00",
+  "at": "2027-01-02T03:32:47+00:00",
   "posts": [
    {
     "posted": "2027-01-01T23:00:32+0000",
-    "views": 1081,
+    "views": 1183,
     "likes": 11,
     "comments": 0,
     "link": "https://www.facebook.com/reel/1738035574662015/"
    },
    {
     "posted": "2027-01-01T16:00:48+0000",
-    "views": 4703,
+    "views": 4759,
     "likes": 43,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1047633968423193/"
    },
    {
     "posted": "2026-12-31T23:00:33+0000",
-    "views": 9739,
+    "views": 9740,
     "likes": 105,
     "comments": 3,
     "link": "https://www.facebook.com/reel/1256406996758511/"
@@ -35,21 +35,21 @@
    },
    {
     "posted": "2026-12-30T23:00:43+0000",
-    "views": 5279,
+    "views": 5280,
     "likes": 40,
     "comments": 2,
     "link": "https://www.facebook.com/reel/2706591736430577/"
    },
    {
     "posted": "2026-12-30T16:00:58+0000",
-    "views": 9324,
+    "views": 9325,
     "likes": 128,
     "comments": 9,
     "link": "https://www.facebook.com/reel/1615785930280399/"
    },
    {
     "posted": "2026-12-29T23:00:18+0000",
-    "views": 48282,
+    "views": 48317,
     "likes": 452,
     "comments": 7,
     "link": "https://www.facebook.com/reel/2224726708079581/"
@@ -63,65 +63,65 @@
    },
    {
     "posted": "2026-12-28T23:00:22+0000",
-    "views": 5582,
+    "views": 5583,
     "likes": 52,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1190179200645980/"
    },
    {
     "posted": "2026-12-28T16:00:29+0000",
-    "views": 6183,
+    "views": 6184,
     "likes": 47,
     "comments": 1,
     "link": "https://www.facebook.com/reel/1889093232283862/"
    }
   ],
   "week": {
-   "day": 53286,
+   "day": 53887,
    "dayEnd": "2027-01-02T08:00:00+0000",
-   "views": 459409,
-   "month": 2341590,
-   "all": 2601159,
+   "views": 460010,
+   "month": 2342191,
+   "all": 2601760,
    "since": "2026-09-22T07:00:00+0000",
    "of": "page",
-   "at": "2027-01-02T03:17:06+00:00"
+   "at": "2027-01-02T03:32:53+00:00"
   }
  },
  "instagram": {
-  "followers": 2309,
-  "at": "2027-01-02T03:17:06+00:00",
+  "followers": 2310,
+  "at": "2027-01-02T03:32:54+00:00",
   "posts": [
    {
     "posted": "2027-01-01T23:00:55+0000",
-    "views": 1657,
-    "likes": 26,
+    "views": 1688,
+    "likes": 27,
     "comments": 1,
     "link": "https://www.instagram.com/reel/Dhq7t6ONDQ7/"
    },
    {
     "posted": "2027-01-01T16:01:39+0000",
-    "views": 2331,
+    "views": 2362,
     "likes": 50,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhqLrv4J0sW/"
    },
    {
     "posted": "2026-12-31T23:00:59+0000",
-    "views": 1999,
+    "views": 2002,
     "likes": 62,
     "comments": 0,
     "link": "https://www.instagram.com/reel/DhoW6SBJFPy/"
    },
    {
     "posted": "2026-12-31T16:01:57+0000",
-    "views": 2311,
+    "views": 2312,
     "likes": 54,
     "comments": 2,
     "link": "https://www.instagram.com/reel/Dhnm7LaBG3N/"
    },
    {
     "posted": "2026-12-30T23:01:06+0000",
-    "views": 544,
+    "views": 548,
     "likes": 15,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhlyJa3spwI/"
@@ -142,21 +142,21 @@
    },
    {
     "posted": "2026-12-29T16:01:22+0000",
-    "views": 4822,
+    "views": 4824,
     "likes": 125,
     "comments": 5,
     "link": "https://www.instagram.com/reel/DhidRAuSZaX/"
    },
    {
     "posted": "2026-12-28T23:01:12+0000",
-    "views": 2353,
+    "views": 2354,
     "likes": 48,
     "comments": 1,
     "link": "https://www.instagram.com/reel/DhgohU5BPPr/"
    },
    {
     "posted": "2026-12-28T16:01:20+0000",
-    "views": 3248,
+    "views": 3249,
     "likes": 68,
     "comments": 0,
     "link": "https://www.instagram.com/reel/Dhf4eMCMZLj/"
@@ -241,8 +241,8 @@
   ],
   [
    "2027-01-01",
-   12487,
-   2309
+   12495,
+   2310
   ]
  ]
 }
